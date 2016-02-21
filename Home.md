@@ -2,7 +2,7 @@
 harian Cina untuk persiapan makanan mungkin kecil dan sederhana, tapi untuk acara formal dapat piring berwarna-warni dan meriah. Bagaimana untuk memenuhi selera dan rasa filsafat makanan Cina makanan penuh bahan sederhana, tidak masalah.
 Sama seperti semua bangsa, dari periode primitif, hasil orang-orang Cina dan laut atau sungai, tergantung pada hasil tangkapan. Seiring waktu, konsumsi harian hewan ternak dan produk daging di kedua bidang. Pada waktu tertentu, ada sayuran kecenderungan kuat biaya makanan didasarkan pada pengenalan Buddhisme melarang membunuh hewan diikuti. Tang dan Song dinasti, di mana penduduk dikalikan dan praktek sangat meningkatkan memeluk agama Buddha.
 Di zaman modern di mana ekonomi tergantung pada pertanian, selain populasi yang besar, pola konsumsi juga tergantung pada produk pertanian dengan sedikit daging.
-sarang burung walet
+sarang burung walet [pakar resep](http://pakarresep.blogspot.co.id)
 Masakan Cina menggunakan berbagai bahan, mulai dari rebung, bunga teratai, chestnut air (Eleocharis manis), sirip hiu, sarang burung, daging penyu, lidah bebek, beruang kaki, lidah dan ikan, Lily Gill, akar dan sebagainya. Orang asing menganggap masakan Cina seperti kuliner eksotis.
 Kebanyakan hidangan campuran berbagai jenis bahan. Daging dan sayuran yang disajikan secara bersamaan. Bumbu dan rasa yang ditambahkan selama memasak.
 potongan-potongan kecil sayuran atau daging untuk dimakan dengan sumpit samping, mudah untuk menghemat bahan bakar dan dapat mempersingkat waktu, agar bumbu meresap.
